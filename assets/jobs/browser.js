@@ -11,6 +11,12 @@
  $('sector').innerHTML='<option value="">All job types</option>'+[...new Set(jobs.map(j=>j.sector))].sort().map(s=>`<option>${esc(s)}</option>`).join('');
  $('role-count').textContent=jobs.length;
  function render(){
+  if(['Germany','Romania'].includes(active)){
+   $('results').textContent=active+' · Eligibility enquiries only';
+   $('job-grid').innerHTML=`<div class="z-empty"><h2>${esc(active)}: eligibility enquiry only</h2><p>Current employer offers, salaries and contract terms are pending confirmation. No payment is requested for an eligibility enquiry.</p><a class="z-button" href="/programmes/#${active.toLowerCase()}">View eligibility information ↗</a></div>`;
+   document.querySelectorAll('[data-country]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.country===active)));
+   return;
+  }
   const q=$('search').value.trim().toLowerCase(),sector=$('sector').value;
   const shown=jobs.filter(j=>(active==='All countries'||j.country===active)&&(!sector||j.sector===sector)&&(!q||`${j.title} ${j.country} ${j.sector} ${j.duties}`.toLowerCase().includes(q)));
   $('results').textContent=`${shown.length} ${shown.length===1?'role':'roles'}${active==='All countries'?' across '+countries.length+' countries':' in '+active}`;
