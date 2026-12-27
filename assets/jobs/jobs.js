@@ -40,13 +40,13 @@ window.ZRA_JOBS={
       "name": "Germany",
       "flag": "🇩🇪",
       "image": "factory",
-      "summary": "General support worker; Sorting, packing & assembly support"
+      "summary": "Qualified skilled trades and technical careers · eligibility enquiry only"
     },
     {
       "name": "Romania",
       "flag": "🇷🇴",
       "image": "factory",
-      "summary": "Garment production worker / general labourer; Sewing specialist / tailor"
+      "summary": "Career eligibility and employer-approved opportunities · eligibility enquiry only"
     },
     {
       "name": "Denmark",
@@ -630,66 +630,6 @@ window.ZRA_JOBS={
       "payNote": "Net figure is an estimate in the supplied materials. Confirm deductions and the complete written offer.",
       "location": "Birkirkara / St. Paul’s Bay",
       "timing": "Indicative overall process: 5–8 months; not a guaranteed departure date."
-    },
-    {
-      "id": "germany-general-support-worker",
-      "country": "Germany",
-      "title": "General support worker",
-      "sector": "Manufacturing",
-      "image": "factory",
-      "duties": "Duties and workplace allocation follow the individual employer offer.",
-      "requirements": "Passport, current CV, relevant references and role-specific qualifications where applicable. Immigration-route eligibility is checked individually; this offer is not open to every profile.",
-      "pay": "From €2,200 target net/month in the proposal. This target is not a confirmed take-home salary; the employer and legal employment route must be verified.",
-      "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
-      "housing": "Accommodation, meals, working hours, overtime, deductions and travel arrangements require confirmation in the final employer offer.",
-      "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 5–9 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
-    },
-    {
-      "id": "germany-sorting-packing-assembly-support",
-      "country": "Germany",
-      "title": "Sorting, packing & assembly support",
-      "sector": "Manufacturing",
-      "image": "factory",
-      "duties": "Duties and workplace allocation follow the individual employer offer.",
-      "requirements": "Passport, current CV, relevant references and role-specific qualifications where applicable. Immigration-route eligibility is checked individually; this offer is not open to every profile.",
-      "pay": "From €2,200 target net/month in the proposal. This target is not a confirmed take-home salary; the employer and legal employment route must be verified.",
-      "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
-      "housing": "Accommodation, meals, working hours, overtime, deductions and travel arrangements require confirmation in the final employer offer.",
-      "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 5–9 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
-    },
-    {
-      "id": "romania-garment-production-worker-general-labourer",
-      "country": "Romania",
-      "title": "Garment production worker / general labourer",
-      "sector": "Manufacturing",
-      "image": "factory",
-      "duties": "Duties and workplace allocation follow the individual employer offer.",
-      "requirements": "Passport, CV, photos, police clearance and medical fitness. Sewing specialists need relevant practical experience; shift readiness and reliable attendance are important.",
-      "pay": "€880/month quoted in the proposal; gross/net basis and deductions require confirmation.",
-      "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
-      "housing": "Two-year full-time contract quoted. Housing and meals are provided or covered under the agreed employer arrangements; confirm any charges and bonuses.",
-      "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 4–7 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
-    },
-    {
-      "id": "romania-sewing-specialist-tailor",
-      "country": "Romania",
-      "title": "Sewing specialist / tailor",
-      "sector": "Manufacturing",
-      "image": "factory",
-      "duties": "Duties and workplace allocation follow the individual employer offer.",
-      "requirements": "Passport, CV, photos, police clearance and medical fitness. Sewing specialists need relevant practical experience; shift readiness and reliable attendance are important.",
-      "pay": "€880/month quoted in the proposal; gross/net basis and deductions require confirmation.",
-      "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
-      "housing": "Two-year full-time contract quoted. Housing and meals are provided or covered under the agreed employer arrangements; confirm any charges and bonuses.",
-      "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 4–7 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
     },
     {
       "id": "denmark-night-cleaners-schools",
