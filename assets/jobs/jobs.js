@@ -52,7 +52,7 @@ window.ZRA_JOBS={
       "name": "Denmark",
       "flag": "🇩🇰",
       "image": "hospitality",
-      "summary": "Night cleaners — schools; Night cleaners — kindergartens; Night cleaners — offices"
+      "summary": "Night cleaning · employer offer and permit route pending · eligibility enquiry only"
     },
     {
       "name": "Belgium",
@@ -639,12 +639,12 @@ window.ZRA_JOBS={
       "image": "hospitality",
       "duties": "Duties and workplace allocation follow the individual employer offer.",
       "requirements": "Passport, CV, photos, police clearance and cleaning references if available. Ability to follow safety instructions and work nights. A cleaning role alone does not establish immigration eligibility.",
-      "pay": "€2,700 target net/month in the proposal. The employer must confirm salary and an eligible employment route before commitment.",
+      "pay": "Employer offer, salary and lawful permit route pending. No deposit requested.",
       "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
       "housing": "Housing, meals, exact hours, working language and deductions are employer-specific and require confirmation.",
       "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 4–7 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
+      "timing": "Processing timeline pending written employer offer.",
+      "payNote": "Eligibility enquiry only. No confirmed vacancy."
     },
     {
       "id": "denmark-night-cleaners-kindergartens",
@@ -654,12 +654,12 @@ window.ZRA_JOBS={
       "image": "hospitality",
       "duties": "Duties and workplace allocation follow the individual employer offer.",
       "requirements": "Passport, CV, photos, police clearance and cleaning references if available. Ability to follow safety instructions and work nights. A cleaning role alone does not establish immigration eligibility.",
-      "pay": "€2,700 target net/month in the proposal. The employer must confirm salary and an eligible employment route before commitment.",
+      "pay": "Employer offer, salary and lawful permit route pending. No deposit requested.",
       "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
       "housing": "Housing, meals, exact hours, working language and deductions are employer-specific and require confirmation.",
       "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 4–7 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
+      "timing": "Processing timeline pending written employer offer.",
+      "payNote": "Eligibility enquiry only. No confirmed vacancy."
     },
     {
       "id": "denmark-night-cleaners-offices",
@@ -669,12 +669,12 @@ window.ZRA_JOBS={
       "image": "hospitality",
       "duties": "Duties and workplace allocation follow the individual employer offer.",
       "requirements": "Passport, CV, photos, police clearance and cleaning references if available. Ability to follow safety instructions and work nights. A cleaning role alone does not establish immigration eligibility.",
-      "pay": "€2,700 target net/month in the proposal. The employer must confirm salary and an eligible employment route before commitment.",
+      "pay": "Employer offer, salary and lawful permit route pending. No deposit requested.",
       "hours": "Exact hours, shifts and overtime are confirmed in the written offer.",
       "housing": "Housing, meals, exact hours, working language and deductions are employer-specific and require confirmation.",
       "documents": "Valid passport, updated CV and recent photo. Further documents depend on the employer and application route.",
-      "timing": "Estimated overall process: 4–7 months.",
-      "payNote": "Read the programme details and request the current employer offer before committing."
+      "timing": "Processing timeline pending written employer offer.",
+      "payNote": "Eligibility enquiry only. No confirmed vacancy."
     },
     {
       "id": "belgium-manufacturing-plant-loader",
